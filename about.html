@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="zh-Hant-TW" class="no-js">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>關於｜412431396-張鈞凱</title>
+<meta name="description" content="這個學習計畫與寫作方法">
+<link rel="icon" href="assets/img/logo.svg" type="image/svg+xml">
+<link rel="stylesheet" href="assets/css/style.css">
+<script>try{var t=localStorage.getItem('theme')||(matchMedia('(prefers-color-scheme: dark)').matches?'dark':'light');document.documentElement.setAttribute('data-theme',t)}catch(e){}</script>
+</head>
+<body>
+<a class="skip" href="#main">跳到主要內容</a>
+<header class="site-header"><div class="wrap">
+<a class="brand" href="index.html"><img src="assets/img/logo.svg" alt="" width="30" height="30"><span>412431396-張鈞凱<span class="sub">｜系統基礎</span></span></a>
+<nav class="mainnav" id="mainnav" aria-label="主選單"><ul><li class=""><a class="top" href="index.html">首頁</a></li><li class="has-sub "><a class="top" href="os/index.html">作業系統</a><ul class="dropdown"><li class="sec-overview"><a href="os/index.html"><b>作業系統總覽</b><small>CPU、指令、kernel、system call、process</small></a></li><li><a href="os/threads.html">02・Thread 與 race condition<small>很多人同時按，數字算錯了</small></a></li><li><a href="os/locks.html">03・Lock 與 deadlock<small>上了鎖，結果卡死了</small></a></li></ul></li><li class="has-sub "><a class="top" href="memory/index.html">記憶體與儲存</a><ul class="dropdown"><li class="sec-overview"><a href="memory/index.html"><b>記憶體與儲存總覽</b><small>register、cache、RAM、磁碟各差多快</small></a></li><li><a href="memory/virtual-memory.html">05・Virtual memory<small>每個程式都以為自己獨占記憶體</small></a></li><li><a href="memory/storage.html">06・硬碟、file system 與 crash consistency<small>寫進硬碟，還要撐過當機</small></a></li></ul></li><li class=""><a class="top" href="network/index.html">網路</a></li><li class=""><a class="top" href="glossary.html">詞彙表</a></li><li class="active"><a class="top" href="about.html" aria-current="page">關於</a></li></ul></nav>
+<div class="tools"><button class="icon-btn" id="theme-btn" type="button" aria-label="切換深色模式">☾</button><button class="icon-btn menu-btn" id="menu-btn" type="button" aria-label="選單" aria-expanded="false">☰</button></div>
+</div><div class="progress"></div></header>
+<div class="layout"><aside class="sidebar" aria-label="學習路線"><h4>學習路線</h4><h4 style="margin-top:14px;text-transform:none;letter-spacing:.02em">作業系統</h4><ol><li><a href="os/index.html"><span class="num">01</span><span>程式怎麼跑起來</span></a></li><li class="child"><a href="os/threads.html"><span class="num">02</span><span>Thread 與 race condition</span></a></li><li class="child"><a href="os/locks.html"><span class="num">03</span><span>Lock 與 deadlock</span></a></li></ol><h4 style="margin-top:14px;text-transform:none;letter-spacing:.02em">記憶體與儲存</h4><ol><li><a href="memory/index.html"><span class="num">04</span><span>記憶體階層</span></a></li><li class="child"><a href="memory/virtual-memory.html"><span class="num">05</span><span>Virtual memory</span></a></li><li class="child"><a href="memory/storage.html"><span class="num">06</span><span>File system 與存檔</span></a></li></ol><h4 style="margin-top:14px;text-transform:none;letter-spacing:.02em">網路</h4><ol><li><a href="network/index.html"><span class="num">07</span><span>網路</span></a></li></ol><div class="journey">主線：一個計數器程式，從一台電腦長大到透過網路服務別人。照編號讀，每一頁都接著上一頁的問題。<br><a href="glossary.html">查詞彙表 →</a></div></aside><main id="main"><article><nav class="crumbs" aria-label="麵包屑"><a href="index.html">首頁</a><span>/</span><b>關於</b></nav><span class="kicker">關於</span><h1>關於這個網站</h1><p class="lede">這個網站是我自學「系統基礎」的成果之一：把一套 8 週、50 堂的個人課程，濃縮成七站可以從零讀懂的導覽。</p><div class="meta"><span>⏱ 約 3 分鐘</span><span>✍ 張鈞凱</span><span>📅 2026 年 12 月</span></div><figure class="hero-img"><img src="assets/img/journey.svg" alt="計數器程式的學習路線" loading="lazy"><figcaption>整個網站的路線：作業系統 → 記憶體與儲存 → 網路。</figcaption></figure><h2 id="why" data-short="為什麼做"><span class="sn">1</span>為什麼做這個</h2><p>我是機械系的學生，自學軟體。寫過一點 C（linked list、queue、stack），可是一直搞不懂程式在機器上「實際」是怎麼跑的：thread 為什麼會算錯？記憶體不夠時發生什麼事？一個網址按下去，經過了哪些東西？</p>
+<p>在 AI 能幫忙寫程式的時代，我覺得真正重要的反而是這些底層判斷力：知道一個設計的代價在哪裡、真實系統會怎麼出事。所以我替自己規劃了一套「系統基礎」課程，涵蓋作業系統、網路、記憶體與儲存、資料與分散式系統、AI 系統整合，共 8 週 50 堂，做成手機上的學習 app 每天讀。</p>
+<p>這個網站從那套課程裡挑出最核心的前三個主題，重新整理成一條故事線，讓跟我一樣從零開始的自學者，也能一頁一頁建立起概念。</p><h2 id="method" data-short="寫作規則"><span class="sn">2</span>寫作的規則</h2><div class="tbl"><table><thead><tr><th>規則</th><th>做法</th></tr></thead><tbody><tr><td>從零可讀</td><td>沒有電腦概念的人，只靠前面讀過的內容就能看懂每一句。新詞先解釋再使用，連學習目標也不能用還沒教過的詞。</td></tr><tr><td>不用比喻</td><td>不說「X 就像 Y」。改用引導式推進：提出困境 →「你想想看」→ 帶出工具 →「你看，這樣就可以了」，再用「換句話說」重講。</td></tr><tr><td>降低抽象</td><td>多用幾行的 C／Python 程式和硬體層級的例子：哪個指令、哪個 register、記憶體哪一格。程式都實際跑過，附真實輸出。</td></tr><tr><td>說清楚資料在哪</td><td>每一步都講數字在 register、記憶體還是磁碟，並用逐步圖解畫出它怎麼移動。</td></tr><tr><td>下結論前先串一次</td><td>給名詞之前，先把剛剛的例子從頭到尾完整走一遍，再命名。</td></tr><tr><td>深度不是通識</td><td>每個觀念都回答：解決什麼問題、代價是什麼、真實系統怎麼出事。</td></tr></tbody></table></div><h2 id="structure" data-short="每站結構"><span class="sn">3</span>每一站的結構</h2><ol>
+<li><b>讀完這一頁，你能夠</b>：這一站的學習目標。</li>
+<li><b>開場複習＋師生對話</b>：撿回上一站停在哪裡，再用一小段對話丟出這一站的問題。</li>
+<li><b>引導式推進</b>：困境 → 你想想看 → 解法，搭配程式、實測輸出和逐步圖解。</li>
+<li><b>小測驗、你想想看</b>：每個錯誤選項都對應一個真實的誤解，可以改答案、再點一次取消。</li>
+<li><b>工程現場</b>：真實系統裡的事故和判斷。</li>
+<li><b>延伸閱讀</b>：外部的教科書和官方文件。</li>
+<li><b>上一站／下一站</b>：照順序讀，故事不會斷。</li></ol><h2 id="tech" data-short="技術"><span class="sn">4</span>網站怎麼做的</h2><p>整個網站是純 HTML、CSS 和一點 JavaScript，不依賴任何框架或外部資源，可以直接放上 GitHub Pages 等任何靜態網站服務。</p>
+<ul><li>頁面由一支 Python 產生器輸出：版型、導覽列、側欄、麵包屑、上一站／下一站都是自動產生，並在產生時檢查所有內部連結和詞彙表的錨點。</li>
+<li>所有圖解都是用程式畫的 SVG，所以在手機和電腦上都清晰；逐步圖解可以上一步、下一步、自動播放。</li>
+<li>支援深色模式（右上角 ☾）、手機選單、閱讀進度條、本頁大綱。</li>
+<li>程式範例和實驗輸出都在 Linux（4 核心、x86-64）上實際執行取得。</li></ul><h2 id="refs" data-short="參考資料"><span class="sn">5</span>參考資料與致謝</h2><p>參考書只用來查核，內容一律重新撰寫，不搬原文段落或圖表：</p>
+<ul>
+<li>Remzi H. Arpaci-Dusseau and Andrea C. Arpaci-Dusseau, <a class="ext" href="https://pages.cs.wisc.edu/~remzi/OSTEP/" target="_blank" rel="noopener"><i>Operating Systems: Three Easy Pieces</i></a>。這個網站「先問問題」的語氣，很大部分受它影響。</li>
+<li>Abraham Silberschatz et al., <a class="ext" href="https://www.os-book.com/OS10/" target="_blank" rel="noopener"><i>Operating System Concepts</i></a></li>
+<li>James Kurose and Keith Ross, <a class="ext" href="https://gaia.cs.umass.edu/kurose_ross/index.php" target="_blank" rel="noopener"><i>Computer Networking: A Top-Down Approach</i></a></li>
+<li><a class="ext" href="https://man7.org/linux/man-pages/" target="_blank" rel="noopener">Linux man pages</a>、<a class="ext" href="https://developer.mozilla.org/en-US/docs/Web/HTTP" target="_blank" rel="noopener">MDN Web Docs</a>、<a class="ext" href="https://www.rfc-editor.org/" target="_blank" rel="noopener">IETF RFC</a></li>
+</ul>
+<p>課程內容與網站的撰寫過程中，使用了 AI 助理（Claude）協助整理文字、產生圖解和執行實驗，所有內容都由我閱讀、檢查並依照上面的寫作規則修改。</p><p><a class="btn primary" href="os/index.html">從第 01 站開始讀 →</a></p></article></main><aside class="toc" aria-label="本頁大綱"><h4>本頁大綱</h4><ol id="toc-list"></ol></aside></div>
+<footer class="site"><div class="wrap"><div><b>412431396-張鈞凱</b><br>系統基礎：從零看懂電腦怎麼運作<br>內容為自學整理，參考書只用來查核，文字與圖解皆重新撰寫。</div><div>站內：<a href="index.html">首頁</a>・<a href="os/index.html">作業系統</a>・<a href="memory/index.html">記憶體與儲存</a>・<a href="network/index.html">網路</a>・<a href="glossary.html">詞彙表</a>・<a href="about.html">關於</a><br>主要參考：<a class="ext" href="https://pages.cs.wisc.edu/~remzi/OSTEP/" target="_blank" rel="noopener">OSTEP</a>・<a class="ext" href="https://developer.mozilla.org/en-US/docs/Web/HTTP" target="_blank" rel="noopener">MDN Web Docs</a>・<a class="ext" href="https://man7.org/linux/man-pages/" target="_blank" rel="noopener">Linux man pages</a></div></div></footer>
+<script src="assets/js/site.js"></script>
+<script src="assets/js/lab.js"></script>
+</body>
+</html>
